@@ -2086,7 +2086,7 @@
     {
       "id": 1141,
       "kategorie": "mathe",
-      "frage": "Ohne Taschenrechner:\n*199 + 199 + 199 = ?*",
+      "frage": "Ohne Taschenrechner:\n*199 + 199 + 199*",
       "loesung": "597",
       "erklaerung": "Rechne mit 200: 3 × 200 = 600. Du hast pro Zahl 1 zu viel genommen, also 600 − 3 = 597. Klappt mit jeder Zahl knapp unter einer runden!",
       "schwierigkeit": "leicht",
@@ -2182,7 +2182,7 @@
       },
       "recht": "links",
       "loesung": "Gleich viel – Anna hat recht",
-      "erklaerung": "Schneid die Pizza in 8 Stücke: Die Hälfte sind genau *4 Stücke*. Mehr Stücke heißt nicht mehr Pizza!",
+      "erklaerung": "Schneid die Pizza in 8 Stücke: Die Hälfte sind genau *4 Stücke*. Mehr Stücke heißt nicht mehr Pizza!",
       "sprich": "Was ist mehr Pizza: eine halbe Pizza oder vier Achtel? Anna sagt gleich viel. Ben sagt vier Achtel. Wer hat recht?",
       "sprich_loesung": "Anna hat recht! Vier Achtel sind eine halbe Pizza.",
       "schwierigkeit": "leicht",
@@ -2318,9 +2318,9 @@
       "id": 1152,
       "kategorie": "iq",
       "thema": "trend_2026_12_16_kino",
-      "frage": "In der *Kinoschlange* stehst du an *5. Stelle von vorne* und an *5. Stelle von hinten*. Wie viele Leute stehen in der Schlange?",
+      "frage": "In der *Kinoschlange* stehst du an *5. Stelle von vorne* und an *5. Stelle von hinten*. Wie viele Leute stehen in der Schlange?",
       "loesung": "9",
-      "erklaerung": "4 vor dir, 4 hinter dir, plus du = 9 – nicht 10, sonst zählst du dich doppelt! Wusstest du? Die erste Kino-Vorführung war 1895 in Paris.",
+      "erklaerung": "4 vor dir, 4 hinter dir, plus du = 9 – nicht 10, sonst zählst du dich doppelt! Wusstest du? Die ersten Kino-Vorführungen gab es 1895 – in Berlin und in Paris.",
       "schwierigkeit": "mittel",
       "status": "neu",
       "konzept": "position-vorne-hinten"
@@ -2330,7 +2330,7 @@
       "kategorie": "iq",
       "typ": "duell",
       "thema": "trend_2026_12_13_sternschnuppen",
-      "frage": "Lea sieht *12 Sternschnuppen*, Tom *10* – *4 davon* sahen beide. Wie viele *verschiedene* waren es?",
+      "frage": "Lea sieht *12 Sternschnuppen*, Tom sieht *10*. Beide haben *dieselben 4* gesehen. Wie viele *verschiedene* waren es?",
       "links": {
         "name": "Anna",
         "sagt": "22"
@@ -2342,7 +2342,7 @@
       "recht": "rechts",
       "loesung": "18 – Ben hat recht",
       "erklaerung": "Die 4 gemeinsamen sind doppelt gezählt: 12 + 10 − 4 = *18*. Wusstest du? Die Geminiden stammen von einem Asteroiden.",
-      "sprich": "Lea zählt zwölf Sternschnuppen, Tom zehn. Vier davon sahen beide. Anna sagt zweiundzwanzig. Ben sagt achtzehn. Wer hat recht?",
+      "sprich": "Lea sieht zwölf Sternschnuppen, Tom sieht zehn. Beide haben dieselben vier gesehen. Anna sagt zweiundzwanzig. Ben sagt achtzehn. Wer hat recht?",
       "sprich_loesung": "Ben hat recht! Die vier gemeinsamen zählen nur einmal.",
       "schwierigkeit": "mittel",
       "status": "neu",
