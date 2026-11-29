@@ -88,10 +88,11 @@ python generate.py --liste                # Status (und geplante Termine) kontro
 
 ### Wöchentliche Planung in der Cloud
 
-Jeden Sonntagmorgen plant eine Claude-Aufgabe automatisch die nächste Woche (Mo–So) und legt die fertige `metricool_….csv` in den Drive-Ordner `IQKnacker Videos` – du musst sie nur noch in Metricool importieren. Dafür braucht sie keine lokalen Videos:
+Jeden Sonntagmorgen plant eine Claude-Aufgabe automatisch die nächste Woche (Mo–So) und trägt die Posts seit 29.11.2026 direkt in Metricool ein (Marke „iqknacker“, Instagram und TikTok). Nur wenn Metricool nicht erreichbar ist, legt sie die `metricool_….csv` in den Drive-Ordner `IQKnacker Videos` zum Importieren. Dafür braucht sie keine lokalen Videos:
 
 ```bash
 python generate.py --plan 7 --nur-drive
+python generate.py --metricool-posts 2026-12-12 2026-12-18 --netzwerke instagram,tiktok   # Posts als JSON für Metricools API
 ```
 
 - `--nur-drive` macht nahtlos nach dem letzten verplanten Tag weiter (frühestens morgen) und nimmt nur Rätsel, deren Video in `drive_links.json` steht (Dateiname → Google-Drive-Datei-ID).

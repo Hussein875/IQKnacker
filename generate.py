@@ -833,6 +833,47 @@ def plan_als_metricool(ausgabe, cfg, posts, von, bis):
     return dateien, ohne_link
 
 
+def metricool_posts(raetsel, cfg, von, bis, netzwerke=("instagram", "tiktok", "youtube")):
+    """Die geplanten Posts vom Tag `von` bis `bis` (je einschließlich, JJJJ-MM-TT) als Daten für Metricools API
+    (createScheduledPost der Marke „iqknacker“) – mit denselben Einstellungen wie die CSV. Gibt pro Post eine
+    JSON-Zeile aus: id, termin, date (mit Zeitzone) und info (fertiger JSON-Text für das Feld `info`).
+    Über die API verlangt TikTok einen Titel: Dort steht die Caption, wie bei einem normalen TikTok-Video.
+    `netzwerke`: nur die, die bei der Marke in Metricool verbunden sind (sonst lehnt Metricool den Post ab)."""
+    from zoneinfo import ZoneInfo
+    mc = cfg.get("metricool", {})
+    zone = ZoneInfo("Europe/Berlin")
+    posts = sorted((r for r in raetsel if r.get("termin") and r["status"] != "gepostet"
+                    and von <= r["termin"][:10] <= bis), key=lambda r: r["termin"])
+    for r in posts:
+        link = drive_link(cfg, r)
+        if not link:
+            print(f"⚠ Kein Drive-Link für {dateiname(r)}.mp4 – Post übersprungen", file=sys.stderr)
+            continue
+        mit_stimme = r.get("ki_stimme") or r.get("id", 0) >= cfg.get("stimme", {}).get("ab_id", 10 ** 9)
+        ki = bool(mc.get("ki_stimme") and mit_stimme)
+        zeit = datetime.datetime.strptime(r["termin"], "%Y-%m-%d %H:%M").replace(tzinfo=zone)
+        caption = caption_text(r, cfg).strip()
+        info = {
+            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": "", "hasNotReadNotes": False,
+            "media": [link], "mediaAltText": [],
+            "providers": [{"network": n} for n in netzwerke],
+            "publicationDate": {"dateTime": f"{zeit:%Y-%m-%dT%H:%M:%S}", "timezone": "Europe/Berlin"},
+            "shortener": False, "smartLinkData": {"ids": []}, "text": caption,
+            "instagramData": {"type": "REEL", "showReelOnFeed": True},
+            "tiktokData": {"title": caption, "disableComment": False, "disableDuet": False, "disableStitch": False,
+                           "privacyOption": "PUBLIC_TO_EVERYONE", "commercialContentThirdParty": False,
+                           "commercialContentOwnBrand": False, "autoAddMusic": False, "isAigc": ki},
+            "youtubeData": {"title": youtube_titel(caption), "type": "short", "privacy": "public",
+                            "tags": mc.get("youtube_tags", []), "category": mc.get("youtube_kategorie", "EDUCATION"),
+                            "madeForKids": False, "isAiGeneratedContent": ki, "notifySubscribers": True},
+        }
+        for netz, feld in (("instagram", "instagramData"), ("tiktok", "tiktokData"), ("youtube", "youtubeData")):
+            if netz not in netzwerke:
+                del info[feld]
+        print(json.dumps({"id": r["id"], "termin": r["termin"], "date": zeit.isoformat(),
+                          "info": json.dumps(info, ensure_ascii=False)}, ensure_ascii=False))
+
+
 def plan_als_excel(pfad, zeilen):
     try:
         import openpyxl
@@ -993,6 +1034,10 @@ def main():
                         help="für --plan ohne lokale Videos (Cloud): fertig ist, was in drive_links.json steht; "
                              "Termine landen in geplant.json")
     parser.add_argument("--start", help="erster Tag für --plan als JJJJ-MM-TT (Standard: heute, vergangene Uhrzeiten werden übersprungen)")
+    parser.add_argument("--metricool-posts", nargs=2, metavar=("VON", "BIS"),
+                        help="geplante Posts dieser Tage (JJJJ-MM-TT) als JSON-Zeilen für Metricools API")
+    parser.add_argument("--netzwerke", default="instagram,tiktok,youtube",
+                        help="für --metricool-posts: in Metricool verbundene Netzwerke, z. B. instagram,tiktok")
     parser.add_argument("--in-neue", action="store_true",
                         help="für --neu-emoji/--neu-finde (Cloud): in neue_raetsel.json statt raetsel.json, IDs ab 1000")
     parser.add_argument("--schwierigkeit", choices=["leicht", "mittel", "schwer"],
@@ -1070,6 +1115,17 @@ def main():
             r["termin"] = min(r.get("termin") or "9999", f"{datetime.datetime.now():%Y-%m-%d %H:%M}")
         speichere_raetsel(raetsel)
         print(f"✓ Als gepostet markiert: {', '.join(str(r['id']) for r in treffer)}")
+        return
+
+    if args.metricool_posts:
+        try:
+            von, bis = (f"{datetime.date.fromisoformat(d)}" for d in args.metricool_posts)
+        except ValueError:
+            sys.exit("✗ --metricool-posts bitte so angeben: 2026-12-12 2026-12-18")
+        netzwerke = [n.strip() for n in args.netzwerke.split(",") if n.strip()]
+        if not netzwerke or set(netzwerke) - {"instagram", "tiktok", "youtube"}:
+            sys.exit("✗ --netzwerke: nur instagram, tiktok, youtube (Komma-getrennt)")
+        metricool_posts(raetsel, cfg, von, bis, netzwerke)
         return
 
     if args.plan:
