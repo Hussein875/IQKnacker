@@ -833,6 +833,27 @@ def plan_als_metricool(ausgabe, cfg, posts, von, bis):
     return dateien, ohne_link
 
 
+def erster_kommentar(r):
+    """Erster Kommentar des Kanals unter dem Post (Wunsch 04.12.2026: mehr Kommentare). Ein leerer
+    Kommentarbereich schreckt ab – ein Kommentar mit kleiner Herausforderung lädt zum Antworten ein.
+    Verrät nie die Lösung (wer die Kommentare liest, soll trotzdem bis zum Ende rätseln).
+    Steht im Rätsel `kommentar`, gilt der."""
+    if r.get("kommentar"):
+        return r["kommentar"].strip()
+    typ = r.get("typ")
+    if typ == "duell":
+        links = r["links"].get("name", "") if isinstance(r.get("links"), dict) else "Anna"
+        rechts = r["rechts"].get("name", "") if isinstance(r.get("rechts"), dict) else "Ben"
+        return f"Ich hab mich entschieden 😏 Team {links} oder Team {rechts}? Schreib's 👇"
+    if typ == "level":
+        return "Ich bin bis Level 4 gekommen 😅 Schaffst du alle 5? Schreib dein Level 👇"
+    if typ == "fehler":
+        return "Ich hab den Fehler nach 3 Sekunden gesehen 👀 Du schneller? Schreib die Zeile 👇"
+    if r.get("kategorie") == "wort":
+        return "Ich hatte das Wort sofort 😏 Du auch? Schreib es unten 👇"
+    return "Ich hatte es vor dem Countdown 😏 Du auch? Schreib deine Lösung 👇"
+
+
 def metricool_posts(raetsel, cfg, von, bis, netzwerke=("instagram", "tiktok", "youtube")):
     """Die geplanten Posts vom Tag `von` bis `bis` (je einschließlich, JJJJ-MM-TT) als Daten für Metricools API
     (createScheduledPost der Marke „iqknacker“) – mit denselben Einstellungen wie die CSV. Gibt pro Post eine
@@ -854,8 +875,8 @@ def metricool_posts(raetsel, cfg, von, bis, netzwerke=("instagram", "tiktok", "y
         zeit = datetime.datetime.strptime(r["termin"], "%Y-%m-%d %H:%M").replace(tzinfo=zone)
         caption = caption_text(r, cfg).strip()
         info = {
-            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": "", "hasNotReadNotes": False,
-            "media": [link], "mediaAltText": [],
+            "autoPublish": True, "draft": False, "descendants": [], "firstCommentText": erster_kommentar(r),
+            "hasNotReadNotes": False, "media": [link], "mediaAltText": [],
             "providers": [{"network": n} for n in netzwerke],
             "publicationDate": {"dateTime": f"{zeit:%Y-%m-%dT%H:%M:%S}", "timezone": "Europe/Berlin"},
             "shortener": False, "smartLinkData": {"ids": []}, "text": caption,
