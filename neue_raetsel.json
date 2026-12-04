@@ -413,6 +413,52 @@
           "Popcorn bereit? 🎬"
         ]
       }
+    },
+    "trend_2026_12_21_sonnenwende": {
+      "label": "SONNENWENDE",
+      "akzent": "#FFC857",
+      "zeitraum": [
+        "12-19",
+        "12-22"
+      ],
+      "hashtags": [
+        "#wintersonnenwende",
+        "#kürzestertag",
+        "#winteranfang"
+      ],
+      "captions": [
+        "Kürzester Tag des Jahres ☀️ – ab jetzt wird's heller!",
+        "Wintersonnenwende 🌅 – kommst du drauf?"
+      ],
+      "texte": {
+        "hook": [
+          "Kürzester Tag des Jahres ☀️",
+          "Ab jetzt wird's heller 🌅"
+        ]
+      }
+    },
+    "trend_2026_12_24_bescherung": {
+      "label": "BESCHERUNG",
+      "akzent": "#FF6B6B",
+      "zeitraum": [
+        "12-22",
+        "12-25"
+      ],
+      "hashtags": [
+        "#bescherung",
+        "#heiligabend",
+        "#weihnachten"
+      ],
+      "captions": [
+        "Bescherung 🎁 – wer zählt richtig?",
+        "Heiligabend-Rätsel 🎄 – Team Anna oder Team Ben?"
+      ],
+      "texte": {
+        "hook": [
+          "Gleich ist Bescherung 🎁",
+          "Heiligabend-Rätsel 🎄"
+        ]
+      }
     }
   },
   "raetsel": [
@@ -2363,6 +2409,349 @@
       "frage": "🍌 + 🍌 + 🍌 = 15\n🍌 + 🐔 + 🐔 = 23\n🥥 + 🥥 = 8\n*🥥 + 🍌 + 🐔 = ?*",
       "loesung": "18",
       "erklaerung": "🍌 = 5, 🐔 = 9, 🥥 = 4 → 4 + 5 + 9 = 18.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1156,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*LEB___*\n*KÄSE___*\n*PFANN___*",
+      "loesung": "Kuchen",
+      "erklaerung": "Lebkuchen, Käsekuchen, Pfannkuchen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-kuchen"
+    },
+    {
+      "id": 1157,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___KÄPPCHEN*\n*___KOHL*\n*___WEIN*",
+      "loesung": "Rot",
+      "erklaerung": "Rotkäppchen, Rotkohl, Rotwein.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-rot"
+    },
+    {
+      "id": 1158,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*LICHTER___*\n*MENSCHEN___*\n*FAHRRAD___*",
+      "loesung": "Kette",
+      "erklaerung": "Lichterkette, Menschenkette, Fahrradkette.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-kette"
+    },
+    {
+      "id": 1159,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___BAND*\n*___IDEE*\n*___KORB*",
+      "loesung": "Geschenk",
+      "erklaerung": "Geschenkband, Geschenkidee, Geschenkkorb.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-geschenk"
+    },
+    {
+      "id": 1160,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___BLÜMCHEN*\n*___HAUT*\n*___BRATEN*",
+      "loesung": "Gänse",
+      "erklaerung": "Gänseblümchen, Gänsehaut, Gänsebraten.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-gaense"
+    },
+    {
+      "id": 1161,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*SCHNEE___*\n*HAFER___*\n*KOKOS___*",
+      "loesung": "Flocke",
+      "erklaerung": "Schneeflocke, Haferflocke, Kokosflocke.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-flocke"
+    },
+    {
+      "id": 1162,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*125 × 16 = ?*",
+      "loesung": "2.000",
+      "erklaerung": "Merk dir: *125 × 8 = 1.000*. Und 16 ist 2 × 8 – also 2 × 1.000 = 2.000.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "mal-125-trick"
+    },
+    {
+      "id": 1163,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*17 × 6 + 17 × 4 = ?*",
+      "loesung": "170",
+      "erklaerung": "Beide Male 17! Also 17 × (6 + 4) = *17 × 10* = 170. Ausklammern spart das Rechnen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "ausklammern-trick"
+    },
+    {
+      "id": 1164,
+      "kategorie": "iq",
+      "frage": "Denk dir eine Zahl.\n*Verdopple* sie, rechne *+ 10*,\n*halbiere* das Ergebnis\nund zieh deine Zahl *ab*.\nWas kommt raus?",
+      "loesung": "5",
+      "erklaerung": "Verdoppeln und Halbieren heben sich auf – übrig bleibt die Hälfte von 10: *immer 5*, egal welche Zahl du nimmst!",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "zahlen-zaubertrick"
+    },
+    {
+      "id": 1165,
+      "kategorie": "mathe",
+      "frage": "*11 × 11 = 121*\nWas ist dann\n*111 × 111 = ?*",
+      "loesung": "12.321",
+      "erklaerung": "Die Ziffern zählen hoch und wieder runter: 1-2-3-2-1. Denn 11.100 + 1.110 + 111 = *12.321*.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "einser-quadrat-muster"
+    },
+    {
+      "id": 1166,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Vom *1. in den 2. Stock* brauchst du *10 Sekunden*. Wie lange vom *1. in den 4. Stock*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "30 Sek."
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "40 Sek."
+      },
+      "recht": "links",
+      "loesung": "30 Sekunden – Anna hat recht",
+      "erklaerung": "Vom 1. in den 4. Stock sind es nur *3 Treppen*: 3 × 10 = 30 Sekunden.",
+      "sprich": "Vom ersten in den zweiten Stock brauchst du zehn Sekunden. Wie lange vom ersten in den vierten Stock? Anna sagt dreißig Sekunden. Ben sagt vierzig. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Es sind nur drei Treppen.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "stockwerke-treppen"
+    },
+    {
+      "id": 1167,
+      "kategorie": "mathe",
+      "typ": "duell",
+      "frage": "Ist ein *Quadrat* auch ein *Rechteck*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "Nein!"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "Ja!"
+      },
+      "recht": "rechts",
+      "loesung": "Ja – Ben hat recht",
+      "erklaerung": "Rechteck heißt: *4 rechte Winkel*. Die hat ein Quadrat auch – nur mit 4 gleich langen Seiten.",
+      "sprich": "Ist ein Quadrat auch ein Rechteck? Anna sagt nein. Ben sagt ja. Wer hat recht?",
+      "sprich_loesung": "Ben hat recht! Ein Quadrat hat auch vier rechte Winkel.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "quadrat-ist-rechteck"
+    },
+    {
+      "id": 1168,
+      "kategorie": "mathe",
+      "typ": "duell",
+      "frage": "Was ist *mehr Kuchen*: ein *Drittel* oder ein *Viertel*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "Ein Drittel"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "Ein Viertel"
+      },
+      "recht": "links",
+      "loesung": "Ein Drittel – Anna hat recht",
+      "erklaerung": "In 3 Teile geschnitten sind die Stücke *größer* als in 4 Teile. Größere Zahl unten = kleineres Stück!",
+      "sprich": "Was ist mehr Kuchen: ein Drittel oder ein Viertel? Anna sagt ein Drittel. Ben sagt ein Viertel. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Ein Drittel ist das größere Stück.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "groesserer-nenner-kleiner"
+    },
+    {
+      "id": 1169,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Minus – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*15 − 7*",
+          "loesung": "8",
+          "sprich": "Fünfzehn minus sieben?"
+        },
+        {
+          "frage": "*50 − 18*",
+          "loesung": "32",
+          "sprich": "Fünfzig minus achtzehn?"
+        },
+        {
+          "frage": "*100 − 45*",
+          "loesung": "55",
+          "sprich": "Hundert minus fünfundvierzig?"
+        },
+        {
+          "frage": "*200 − 125*",
+          "loesung": "75",
+          "sprich": "Zweihundert minus hundertfünfundzwanzig?"
+        },
+        {
+          "frage": "*1.000 − 365*",
+          "loesung": "635",
+          "sprich": "Tausend minus dreihundertfünfundsechzig?"
+        }
+      ],
+      "loesung": "8 · 32 · 55 · 75 · 635",
+      "erklaerung": "Trick für 1.000 minus: jede Ziffer bis 9 ergänzen, die letzte bis 10 – aus 365 wird 635.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-minus-1"
+    },
+    {
+      "id": 1170,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Was ist größer? – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*99* oder *101*",
+          "loesung": "101",
+          "sprich": "Was ist größer: neunundneunzig oder hunderteins?"
+        },
+        {
+          "frage": "*3 × 4* oder *2 × 7*",
+          "loesung": "2 × 7 = 14",
+          "sprich": "Drei mal vier oder zwei mal sieben?"
+        },
+        {
+          "frage": "*½ Stunde* oder *25 Min*",
+          "loesung": "½ Stunde = 30 Min",
+          "sprich": "Eine halbe Stunde oder fünfundzwanzig Minuten?"
+        },
+        {
+          "frage": "*10 % von 90* oder *8*",
+          "loesung": "10 % von 90 = 9",
+          "sprich": "Zehn Prozent von neunzig oder acht?"
+        },
+        {
+          "frage": "*7 × 8* oder *60 − 5*",
+          "loesung": "7 × 8 = 56",
+          "sprich": "Sieben mal acht oder sechzig minus fünf?"
+        }
+      ],
+      "loesung": "101 · 2 × 7 · ½ Stunde · 10 % von 90 · 7 × 8",
+      "erklaerung": "14 statt 12 · 30 statt 25 Min · 9 statt 8 · 56 statt 55 – knapp, oder?",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-vergleichen-1"
+    },
+    {
+      "id": 1171,
+      "kategorie": "mathe",
+      "typ": "fehler",
+      "frage": "Welche *Hälfte* stimmt *nicht*?",
+      "zeilen": [
+        "Hälfte von 30 = 15",
+        "Hälfte von 50 = 25",
+        "Hälfte von 70 = 35",
+        "Hälfte von 90 = 40",
+        "Hälfte von 110 = 55"
+      ],
+      "fehler_zeile": 4,
+      "loesung": "Zeile 4",
+      "erklaerung": "Die Hälfte von 90 ist *45*, nicht 40. Denn 45 + 45 = 90!",
+      "sprich": "Eine dieser Rechnungen ist falsch. Findest du sie?",
+      "sprich_loesung": "Zeile vier! Die Hälfte von neunzig ist fünfundvierzig.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-haelfte"
+    },
+    {
+      "id": 1172,
+      "kategorie": "wort",
+      "typ": "fehler",
+      "frage": "Welches Wort ist *falsch*? Schau *genau* hin!",
+      "caption": "Ein Wort ist falsch geschrieben – findest du es? 🕵️",
+      "hashtags": [
+        "#rechtschreibung",
+        "#deutsch",
+        "#findedenfehler",
+        "#weihnachten"
+      ],
+      "zeilen": [
+        "Geschenk",
+        "Lebkuchen",
+        "Schlitten",
+        "Tannenbaum",
+        "Packet"
+      ],
+      "fehler_zeile": 5,
+      "loesung": "Zeile 5",
+      "erklaerung": "Richtig ist *Paket* – nur mit k. Das ck gibt es erst beim Päckchen!",
+      "sprich": "Ein Wort ist falsch geschrieben. Findest du es?",
+      "sprich_loesung": "Zeile fünf! Paket schreibt man nur mit k.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-rechtschreibung-paket"
+    },
+    {
+      "id": 1173,
+      "kategorie": "wort",
+      "thema": "trend_2026_12_21_sonnenwende",
+      "frage": "Welches Wort passt vor alle drei?\n*___AUFGANG*\n*___BRILLE*\n*___BLUME*",
+      "loesung": "Sonnen",
+      "erklaerung": "Sonnenaufgang, Sonnenbrille, Sonnenblume. Wusstest du? Am 21.12. ist der kürzeste Tag – danach werden die Tage wieder länger.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-sonnen"
+    },
+    {
+      "id": 1174,
+      "kategorie": "iq",
+      "typ": "duell",
+      "thema": "trend_2026_12_24_bescherung",
+      "frage": "*4 Geschwister* – *jeder* schenkt *jedem* anderen etwas. Wie viele *Geschenke* sind das?",
+      "links": {
+        "name": "Anna",
+        "sagt": "6"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "12"
+      },
+      "recht": "rechts",
+      "loesung": "12 – Ben hat recht",
+      "erklaerung": "Jeder beschenkt 3 andere: 4 × 3 = *12*. Wusstest du? „Bescherung“ kommt von bescheren – schenken.",
+      "sprich": "Vier Geschwister. Jeder schenkt jedem anderen etwas. Anna sagt sechs Geschenke. Ben sagt zwölf. Wer hat recht?",
+      "sprich_loesung": "Ben hat recht! Jeder beschenkt drei andere.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "geschenke-jeder-jedem"
+    },
+    {
+      "id": 1175,
+      "kategorie": "emoji",
+      "frage": "🍑 + 🍑 = 6\n🍑 + ⚽ + ⚽ = 11\n🐼 + 🐼 = 2\n*🐼 + 🍑 + ⚽ = ?*",
+      "loesung": "8",
+      "erklaerung": "🍑 = 3, ⚽ = 4, 🐼 = 1 → 1 + 3 + 4 = 8.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1176,
+      "kategorie": "emoji",
+      "frage": "🐷 + 🐷 = 16\n🐷 + 🍌 + 🍌 = 26\n🍑 + 🍑 = 2\n*🍑 + 🐷 + 🍌 = ?*",
+      "loesung": "18",
+      "erklaerung": "🐷 = 8, 🍌 = 9, 🍑 = 1 → 1 + 8 + 9 = 18.",
       "schwierigkeit": "leicht",
       "status": "neu"
     }
