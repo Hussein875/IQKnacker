@@ -18,7 +18,13 @@ for f in "$@"; do
            -c:a aac -b:a 112k -movflags +faststart "$out"
     rm -f "$log"*
     if [ "$(stat -c%s "$out")" -gt $GRENZE ]; then
-      ffmpeg -loglevel error -y -i "$f" -c:v libx264 -b:v 550k -c:a aac -b:a 96k -movflags +faststart "$out"
+      # Lange Videos: Bitrate aus der Länge berechnen (Ziel ~2,8 MB inkl. 96 kbit/s Ton)
+      dauer=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+      vb=$(python3 -c "print(max(250, int(2800000*8/float('$dauer')/1000) - 96 - 20))")
+      ffmpeg -loglevel error -y -i "$f" -c:v libx264 -b:v ${vb}k -pass 1 -passlogfile "$log" -an -f mp4 /dev/null
+      ffmpeg -loglevel error -y -i "$f" -c:v libx264 -b:v ${vb}k -pass 2 -passlogfile "$log" \
+             -c:a aac -b:a 96k -movflags +faststart "$out"
+      rm -f "$log"*
     fi
   fi
   echo "$(sha256sum "$out" | cut -d' ' -f1) $(stat -c%s "$out") $(readlink -f "$out")"
