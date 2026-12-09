@@ -236,6 +236,20 @@ zusätzlich das Feld `typ`. Label, Sprüche, Captions und Hashtags je Format ste
 keine Paradoxien, kein Malnehmen zweier zweistelliger Zahlen. Der Reiz kommt vom Mitmachen und Rechthaben,
 nicht von der Schwierigkeit. Beispiele im richtigen Maß: #1097, #1098, #1105 bis #1110.
 
+**Leicht heißt nicht banal (Rückmeldung vom 09.12.2026: „das dünnste, was du je gemacht hast – langweilig“).**
+Ein Duell braucht eine echte **Falle**: Die schnelle Bauchantwort muss falsch sein, und die Auflösung soll einen
+kleinen „Ach so!“-Moment oder ein Schmunzeln auslösen. Zu dünn – nie wieder: reine Zahlenvergleiche ohne Trick
+(„0,5 oder 0,45?“), Bruch-Grundwissen („halbe Pizza oder 4 Achtel?“, „Drittel oder Viertel?“), Umrechnungen
+(„1 h 30 min = 1,5 h?“). Im richtigen Maß: #1145 (Ziegel = 1 kg + halber Ziegel), #1146 (3 Tabletten alle
+30 Minuten), #1147 (Überlebende begraben), #1168 (10 von 100 abziehen), #1166 (Stockwerke).
+Test vor jedem Duell: „Würden sich in den Kommentaren Leute streiten?“ Wenn nein → verwerfen.
+
+**Tempo (seit 09.12.2026, `tempo.json`).** Videos dauern 12–20 s (Level etwa 25–30 s). `tempo.json` überschreibt
+Stimme und Zeiten aus `config.json` und wird committet: Stimme 1,1-fach, Stille gekappt, Countdown 3 s, Blasen
+erscheinen erst, wenn die Figur spricht. Nach jedem Rendern einen Kontaktbogen ansehen
+(`ffmpeg -i video.mp4 -vf "fps=1,scale=150:267,tile=10x3" -frames:v 1 bogen.png`): Länger als 3 Sekunden darf
+sich nichts im Bild ändern, sonst nachbessern.
+
 **`"typ": "duell"` – Wer hat recht?** Zwei gezeichnete Figuren (Anna und Ben, Aussehen unter `figuren` in
 `config.json`) antworten unterschiedlich; bei der Auflösung jubelt, wer recht hat. Ideal für **Streit-Rätsel**,
 bei denen zwei Antworten naheliegen (Punkt vor Strich, Klammern, „Ist die 0 eine gerade Zahl?“).
