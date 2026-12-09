@@ -98,7 +98,7 @@ python generate.py --metricool-posts 2026-12-12 2026-12-18 --netzwerke instagram
 - `--nur-drive` macht nahtlos nach dem letzten verplanten Tag weiter (frühestens morgen) und nimmt nur Rätsel, deren Video in `drive_links.json` steht (Dateiname → Google-Drive-Datei-ID).
 - **Höchstens 14 Tage im Voraus** (`config.json` → `plan.max_tage_voraus`): Reicht der Plan schon so weit, plant `--plan` nichts („Nichts zu planen“) oder nur die Tage bis zur Grenze. So kommen Verbesserungen spätestens nach zwei Wochen in den Videos an – vorher waren es bis zu drei.
 - Die vergebenen Termine landen in `geplant.json` – das Gedächtnis der Cloud-Planung. `raetsel.json` bleibt unberührt; lokal werden die Termine beim nächsten Aufruf automatisch übernommen.
-- Neue Videos erzeugst du weiter am Mac; sie landen automatisch in Drive und werden ab der nächsten Woche mit eingeplant.
+- **Seit 09.12.2026 rendert die Sonntags-Aufgabe fehlende Videos selbst in der Cloud** (Rätsel aus `neue_raetsel.json` ohne Drive-Link, Erzählerin Laura mit `eleven_v4` – nur lokal in config.json gesetzt), verkleinert sie mit `fuer_drive.sh` auf höchstens 3,1 MB und lädt sie in den Drive-Ordner. Der Mac wird nicht mehr gebraucht.
 
 ### Neue Rätsel aus der Cloud (Trend-Themen)
 
