@@ -220,7 +220,8 @@ def duell_frage_teile(r, cfg):
     if frage[-1:] not in ".?!":
         frage += "?"
     return [(None, frage), (figur_stimme(cfg, links), _antwort_sprechbar(links)),
-            (figur_stimme(cfg, rechts), _antwort_sprechbar(rechts)), (None, "Wer hat recht?")]
+            (figur_stimme(cfg, rechts), _antwort_sprechbar(rechts))] + \
+        ([(None, "Wer hat recht?")] if cfg.get("stimme", {}).get("duell_wer_hat_recht", True) else [])
 
 
 def duell_jubel(r, cfg, zufall):
@@ -296,11 +297,15 @@ def sprich(satz, cfg, cache, voice_id=None):
     return mp3
 
 
+TEMPO = 1.0  # > 1: Stimme schneller abspielen (Tonhöhe bleibt), z. B. 1.1 aus tempo.json
+
+
 def als_samples(ffmpeg, mp3):
     """MP3 → Liste von Float-Samples (Mono, 44,1 kHz). None, wenn das Dekodieren scheitert."""
     import array
+    filter_ = ["-af", f"atempo={TEMPO}"] if TEMPO and abs(TEMPO - 1.0) > 1e-3 else []
     try:
-        roh = subprocess.run([ffmpeg, "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", str(SR),
+        roh = subprocess.run([ffmpeg, "-loglevel", "error", "-i", mp3, *filter_, "-ac", "1", "-ar", str(SR),
                               "-f", "s16le", "-"], check=True, capture_output=True).stdout
     except (subprocess.CalledProcessError, OSError):
         return None

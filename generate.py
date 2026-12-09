@@ -33,6 +33,8 @@ import wave
 
 BASIS = os.path.dirname(os.path.abspath(__file__))
 CONFIG_DATEI = os.path.join(BASIS, "config.json")
+# Überschreibt einzelne Werte aus config.json (Tempo, Stimme) – wird committet, config.json nicht.
+TEMPO_DATEI = os.path.join(BASIS, "tempo.json")
 RAETSEL_DATEI = os.path.join(BASIS, "raetsel.json")
 ARCHIV_DATEI = os.path.join(BASIS, "raetsel_archiv.json")
 PFLICHTFELDER = ["id", "kategorie", "frage", "loesung", "erklaerung", "schwierigkeit", "status"]
@@ -87,7 +89,7 @@ def check():
     ffmpeg = ffmpeg_finden()
     version = subprocess.run([ffmpeg, "-version"], capture_output=True, text=True).stdout.split("\n")[0]
     print(f"FFmpeg:  {version} ✓\n         ({ffmpeg})")
-    cfg = lade_json(CONFIG_DATEI)
+    cfg = lade_config()
     for name, pfad in cfg["schriften"].items():
         voll = os.path.join(BASIS, pfad)
         print(f"Schrift {name}: {pfad}", "✓" if os.path.exists(voll) else "✗ fehlt")
@@ -150,6 +152,27 @@ def nach_drive(video, ziel):
 def lade_json(pfad):
     with open(pfad, encoding="utf-8") as f:
         return json.load(f)
+
+
+def _mischen(basis, oben):
+    for k, v in oben.items():
+        if k.startswith("_"):
+            continue
+        if isinstance(v, dict) and isinstance(basis.get(k), dict):
+            _mischen(basis[k], v)
+        else:
+            basis[k] = v
+    return basis
+
+
+def lade_config():
+    """config.json, darüber tempo.json (falls vorhanden)."""
+    cfg = lade_json(CONFIG_DATEI)
+    if os.path.exists(TEMPO_DATEI):
+        _mischen(cfg, lade_json(TEMPO_DATEI))
+    import stimme
+    stimme.TEMPO = float(cfg.get("stimme", {}).get("tempo", 1.0))
+    return cfg
 
 
 def speichere_raetsel(raetsel):
@@ -571,6 +594,7 @@ def stimme_vorbereiten(r, cfg, ffmpeg):
             samples = stimme.als_samples(ffmpeg, mp3) if mp3 else None
             if samples is None:
                 return None
+            samples = _stille_kappen(samples, st.get("stille_kappen", 0))
             if i:
                 gesamt.extend(array.array("h", [0]) * round(luecke * stimme.SR))
             starts.append(len(gesamt) / stimme.SR)
@@ -604,6 +628,18 @@ def stimme_vorbereiten(r, cfg, ffmpeg):
         teile.append(("abschluss", ende[0]))
         r["_abschluss_min"] = stimme.dauer(ende[0]) + st.get("nach_abschluss", 0.4)
     return r, teile
+
+
+def _stille_kappen(samples, rest):
+    """Stille am Anfang und Ende eines gesprochenen Satzes bis auf `rest` Sekunden kürzen (0 = aus)."""
+    if not rest:
+        return samples
+    import stimme
+    schwelle, n = 600, len(samples)
+    a = next((i for i in range(n) if abs(samples[i]) > schwelle), 0)
+    b = next((i for i in range(n - 1, -1, -1) if abs(samples[i]) > schwelle), n - 1)
+    pad = round(rest * stimme.SR)
+    return samples[max(0, a - pad):min(n, b + 1 + pad)]
 
 
 def stimme_schreiben(renderer, teile, cfg, ziel, rate=44100):
@@ -1069,7 +1105,7 @@ def main():
         check()
         return
 
-    cfg = lade_json(CONFIG_DATEI)
+    cfg = lade_config()
     if args.ohne_aufloesung:
         cfg.setdefault("aufloesung", {})["zeigen"] = False
         cfg["aufloesung"]["_aus"] = True

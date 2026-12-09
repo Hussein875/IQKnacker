@@ -1,0 +1,45 @@
+{
+  "_hinweis": "Seit 09.12.2026: schneller, kein Leerlauf. Überschreibt config.json (wird committet, config.json nicht).",
+  "stimme": {
+    "voice_id": "LB5G0Z4EP98YaEgL654m",
+    "modell": "eleven_v4",
+    "einstellungen": {
+      "stability": 0.5,
+      "speed": 1.2
+    },
+    "nach_frage": 0.15,
+    "nach_loesung": 0.4,
+    "start_frage": 0.0,
+    "start_loesung": 0.05,
+    "stille_kappen": 0.05,
+    "luecke_sprecher": 0.12,
+    "duell_wer_hat_recht": false,
+    "nach_abschluss": 0.2,
+    "tempo": 1.1
+  },
+  "zeiten": {
+    "countdown": {
+      "leicht": 3,
+      "mittel": 3,
+      "schwer": 4,
+      "standard": 3
+    },
+    "countdown_zuschlag": {
+      "emoji": 1
+    },
+    "zeit_um": 0,
+    "abschluss": 1.0,
+    "endkarte": 1.4,
+    "uebergang": 0.2
+  },
+  "aufloesung": {
+    "pause": 0,
+    "zeichen_pro_sekunde": 24,
+    "grunddauer": 0.6,
+    "min_dauer": 2.0,
+    "max_dauer": 5
+  },
+  "animation": {
+    "duell_blasen_mit_stimme": true
+  }
+}
