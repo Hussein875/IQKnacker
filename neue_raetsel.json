@@ -2171,69 +2171,69 @@
     },
     {
       "id": 1145,
-      "kategorie": "mathe",
+      "kategorie": "iq",
       "typ": "duell",
-      "frage": "Was ist *größer*: *0,5* oder *0,45*?",
+      "frage": "Ein Ziegel wiegt *1 kg* plus einen *halben Ziegel*. Wie schwer ist der Ziegel?",
       "links": {
         "name": "Anna",
-        "sagt": "0,5"
+        "sagt": "1,5 kg"
       },
       "rechts": {
         "name": "Ben",
-        "sagt": "0,45"
+        "sagt": "2 kg"
       },
-      "recht": "links",
-      "loesung": "0,5 – Anna hat recht",
-      "erklaerung": "0,5 ist dasselbe wie *0,50* – und 50 Hundertstel sind mehr als 45.",
-      "sprich": "Was ist größer: null Komma fünf oder null Komma vier fünf? Anna sagt null Komma fünf. Ben sagt null Komma vier fünf. Wer hat recht?",
-      "sprich_loesung": "Anna hat recht! Null Komma fünf ist null Komma fünfzig.",
-      "schwierigkeit": "leicht",
+      "recht": "rechts",
+      "loesung": "2 kg – Ben hat recht",
+      "erklaerung": "Der halbe Ziegel wiegt *1 kg* – also wiegt der ganze *2 kg*.",
+      "sprich": "Ein Ziegel wiegt ein Kilo plus einen halben Ziegel. Wie schwer ist er? Anna sagt anderthalb Kilo. Ben sagt zwei Kilo.",
+      "sprich_loesung": "Ben hat recht! Der halbe Ziegel ist das eine Kilo.",
+      "schwierigkeit": "mittel",
       "status": "neu",
-      "konzept": "komma-laenge-falle"
+      "konzept": "ziegel-halber-ziegel"
     },
     {
       "id": 1146,
-      "kategorie": "mathe",
+      "kategorie": "iq",
       "typ": "duell",
-      "frage": "*1 Stunde 30 Minuten* – wie viele *Stunden* sind das?",
+      "frage": "Du nimmst *3 Tabletten*, *alle 30 Minuten* eine. Wie lange dauert das?",
       "links": {
         "name": "Anna",
-        "sagt": "1,3"
+        "sagt": "1 Stunde"
       },
       "rechts": {
         "name": "Ben",
-        "sagt": "1,5"
+        "sagt": "1,5 Stunden"
       },
-      "recht": "rechts",
-      "loesung": "1,5 Stunden – Ben hat recht",
-      "erklaerung": "30 Minuten sind eine *halbe* Stunde, also 1,5. Eine Stunde hat 60 Minuten, nicht 100!",
-      "sprich": "Eine Stunde dreißig Minuten. Wie viele Stunden sind das? Anna sagt eins Komma drei. Ben sagt eins Komma fünf. Wer hat recht?",
-      "sprich_loesung": "Ben hat recht! Dreißig Minuten sind eine halbe Stunde.",
-      "schwierigkeit": "leicht",
+      "recht": "links",
+      "loesung": "1 Stunde – Anna hat recht",
+      "erklaerung": "Die erste sofort, die zweite nach 30, die dritte nach *60 Minuten*.",
+      "sprich": "Drei Tabletten, alle dreißig Minuten eine. Wie lange dauert das? Anna sagt eine Stunde. Ben sagt anderthalb Stunden.",
+      "sprich_loesung": "Anna hat recht! Die erste nimmst du sofort.",
+      "schwierigkeit": "mittel",
       "status": "neu",
-      "konzept": "dezimal-stunden-falle"
+      "konzept": "tabletten-intervalle"
     },
     {
       "id": 1147,
-      "kategorie": "mathe",
+      "kategorie": "iq",
       "typ": "duell",
-      "frage": "Was ist *mehr Pizza*: eine *halbe Pizza* oder *4 Achtel*?",
+      "frage": "Ein Flugzeug stürzt *genau auf der Grenze* ab. Wo begräbt man die *Überlebenden*?",
       "links": {
         "name": "Anna",
-        "sagt": "Gleich!"
+        "sagt": "Im Startland"
       },
       "rechts": {
         "name": "Ben",
-        "sagt": "4 Achtel!"
+        "sagt": "Gar nicht!"
       },
-      "recht": "links",
-      "loesung": "Gleich viel – Anna hat recht",
-      "erklaerung": "Schneid die Pizza in 8 Stücke: Die Hälfte sind genau *4 Stücke*. Mehr Stücke heißt nicht mehr Pizza!",
-      "sprich": "Was ist mehr Pizza: eine halbe Pizza oder vier Achtel? Anna sagt gleich viel. Ben sagt vier Achtel. Wer hat recht?",
-      "sprich_loesung": "Anna hat recht! Vier Achtel sind eine halbe Pizza.",
-      "schwierigkeit": "leicht",
+      "recht": "rechts",
+      "loesung": "Gar nicht – Ben hat recht",
+      "erklaerung": "*Überlebende* begräbt man nicht. Die leben noch! 😅",
+      "sprich": "Ein Flugzeug stürzt genau auf der Grenze ab. Wo begräbt man die Überlebenden? Anna sagt im Startland. Ben sagt gar nicht!",
+      "sprich_loesung": "Ben hat recht! Überlebende begräbt man nicht.",
+      "schwierigkeit": "mittel",
       "status": "neu",
-      "konzept": "bruch-gleich-viel"
+      "konzept": "ueberlebende-falle"
     },
     {
       "id": 1148,
@@ -2558,25 +2558,25 @@
     },
     {
       "id": 1168,
-      "kategorie": "mathe",
+      "kategorie": "iq",
       "typ": "duell",
-      "frage": "Was ist *mehr Kuchen*: ein *Drittel* oder ein *Viertel*?",
+      "frage": "Wie oft kann man *10* von *100* abziehen?",
       "links": {
         "name": "Anna",
-        "sagt": "Ein Drittel"
+        "sagt": "10-mal"
       },
       "rechts": {
         "name": "Ben",
-        "sagt": "Ein Viertel"
+        "sagt": "1-mal"
       },
-      "recht": "links",
-      "loesung": "Ein Drittel – Anna hat recht",
-      "erklaerung": "In 3 Teile geschnitten sind die Stücke *größer* als in 4 Teile. Größere Zahl unten = kleineres Stück!",
-      "sprich": "Was ist mehr Kuchen: ein Drittel oder ein Viertel? Anna sagt ein Drittel. Ben sagt ein Viertel. Wer hat recht?",
-      "sprich_loesung": "Anna hat recht! Ein Drittel ist das größere Stück.",
-      "schwierigkeit": "leicht",
+      "recht": "rechts",
+      "loesung": "1-mal – Ben hat recht",
+      "erklaerung": "Danach ziehst du 10 von *90* ab – nicht mehr von 100.",
+      "sprich": "Wie oft kann man zehn von hundert abziehen? Anna sagt zehnmal. Ben sagt einmal.",
+      "sprich_loesung": "Ben hat recht! Danach sind es nur noch neunzig.",
+      "schwierigkeit": "mittel",
       "status": "neu",
-      "konzept": "groesserer-nenner-kleiner"
+      "konzept": "abziehen-einmal"
     },
     {
       "id": 1169,

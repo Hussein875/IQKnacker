@@ -15,7 +15,8 @@
     "luecke_sprecher": 0.12,
     "duell_wer_hat_recht": false,
     "nach_abschluss": 0.2,
-    "tempo": 1.1
+    "tempo": 1.1,
+    "level_denkzeit": 0.5
   },
   "zeiten": {
     "countdown": {
@@ -41,5 +42,16 @@
   },
   "animation": {
     "duell_blasen_mit_stimme": true
+  },
+  "level": {
+    "sekunden": [
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "aufloesung": 1.0,
+    "abschluss": 1.8
   }
 }

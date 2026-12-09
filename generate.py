@@ -569,7 +569,7 @@ def stimme_vorbereiten(r, cfg, ffmpeg):
                 samples = stimme.als_samples(ffmpeg, mp3) if mp3 else None
                 if samples is None:
                     return r, []
-                paar.append(samples)
+                paar.append(_stille_kappen(samples, cfg["stimme"].get("stille_kappen", 0)))
             teile += [(("frage", i), paar[0]), (("loesung", i), paar[1])]
             zeiten.append((math.ceil(stimme.dauer(paar[0]) + cfg["stimme"].get("level_denkzeit", 1.3)),
                            math.ceil((stimme.dauer(paar[1]) + 0.45) * 2) / 2))
