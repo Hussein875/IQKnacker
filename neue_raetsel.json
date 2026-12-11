@@ -459,6 +459,52 @@
           "Heiligabend-Rätsel 🎄"
         ]
       }
+    },
+    "trend_2026_12_24_supermond": {
+      "label": "SUPERMOND",
+      "akzent": "#C9D6FF",
+      "zeitraum": [
+        "12-24",
+        "12-25"
+      ],
+      "hashtags": [
+        "#supermond",
+        "#vollmond",
+        "#heiligabend"
+      ],
+      "captions": [
+        "Supermond an Heiligabend 🌕 – kommst du drauf?",
+        "Vollmond-Rätsel 🌕 – welches Wort passt?"
+      ],
+      "texte": {
+        "hook": [
+          "Supermond an Heiligabend 🌕",
+          "Schau heute mal nach oben 🌕"
+        ]
+      }
+    },
+    "trend_2026_12_28_feuerwerk": {
+      "label": "FEUERWERK",
+      "akzent": "#FF9F1C",
+      "zeitraum": [
+        "12-28",
+        "12-30"
+      ],
+      "hashtags": [
+        "#silvester",
+        "#feuerwerk",
+        "#faustregel"
+      ],
+      "captions": [
+        "Silvester-Rechnung 🎆 – wie weit ist die Rakete weg?",
+        "Diese Faustregel kennt kaum jemand 🎆"
+      ],
+      "texte": {
+        "hook": [
+          "Bald ist Silvester 🎆",
+          "Zähl mit: 1, 2, 3 … 💥"
+        ]
+      }
     }
   },
   "raetsel": [
@@ -2752,6 +2798,338 @@
       "frage": "🐷 + 🐷 = 16\n🐷 + 🍌 + 🍌 = 26\n🍑 + 🍑 = 2\n*🍑 + 🐷 + 🍌 = ?*",
       "loesung": "18",
       "erklaerung": "🐷 = 8, 🍌 = 9, 🍑 = 1 → 1 + 8 + 9 = 18.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1177,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___ZETTEL*\n*___KONZERT*\n*___LISTE*",
+      "loesung": "Wunsch",
+      "erklaerung": "Wunschzettel, Wunschkonzert, Wunschliste. Wusstest du? Die Weihnachtspostfilialen beantworten jedes Jahr Hunderttausende Wunschzettel.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-wunsch"
+    },
+    {
+      "id": 1178,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___OFEN*\n*___BLECH*\n*___PULVER*",
+      "loesung": "Back",
+      "erklaerung": "Backofen, Backblech, Backpulver. Wusstest du? Backpulver bildet beim Erhitzen Kohlendioxid – die Gasbläschen lassen den Teig aufgehen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-back"
+    },
+    {
+      "id": 1179,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___SCHNEE*\n*___GIER*\n*___JAHR*",
+      "loesung": "Neu",
+      "erklaerung": "Neuschnee, Neugier, Neujahr. Wusstest du? Frischer Neuschnee besteht zu über 90 % aus Luft – darum klingt alles so gedämpft.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-neu"
+    },
+    {
+      "id": 1180,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*SCHALT___*\n*KALENDER___*\n*LICHT___*",
+      "loesung": "Jahr",
+      "erklaerung": "Schaltjahr, Kalenderjahr, Lichtjahr. Wusstest du? Ein Lichtjahr ist keine Zeit, sondern eine Strecke: fast 9,5 Billionen Kilometer!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-jahr"
+    },
+    {
+      "id": 1181,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___WERK*\n*___WEHR*\n*___ZEUG*",
+      "loesung": "Feuer",
+      "erklaerung": "Feuerwerk, Feuerwehr, Feuerzeug. Wusstest du? Die Farben im Feuerwerk kommen von Metallen: Strontium leuchtet rot, Kupfer blau.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-feuer"
+    },
+    {
+      "id": 1182,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*HEILIG___*\n*SILVESTER___*\n*FEIER___*",
+      "loesung": "Abend",
+      "erklaerung": "Heiligabend, Silvesterabend, Feierabend. Wusstest du? Heiligabend ist kein gesetzlicher Feiertag – frei sind offiziell erst der 25. und 26.12.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-abend"
+    },
+    {
+      "id": 1183,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___SCHEIN*\n*___LANDUNG*\n*___SICHEL*",
+      "loesung": "Mond",
+      "erklaerung": "Mondschein, Mondlandung, Mondsichel. Wusstest du? Beim Supermond ist der Mond der Erde besonders nah und wirkt bis zu 14 % größer.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-mond",
+      "thema": "trend_2026_12_24_supermond"
+    },
+    {
+      "id": 1184,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*365 : 5 = ?*",
+      "loesung": "73",
+      "erklaerung": "Trick: Durch 5 ist dasselbe wie *mal 2, dann durch 10*. 365 × 2 = 730 – durch 10 = *73*. Klappt mit jeder Zahl!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "durch-5-trick"
+    },
+    {
+      "id": 1185,
+      "kategorie": "mathe",
+      "frage": "Rechne im Kopf:\n*1 × 2 × 3 × 4 × 5 × 6 × 7 × 8 × 9 × 0 = ?*",
+      "loesung": "0",
+      "erklaerung": "Ganz hinten steht *× 0* – und alles mal 0 ist 0. Wer vorne losrechnet, kommt umsonst bis 362.880! 😅",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "mal-null-falle"
+    },
+    {
+      "id": 1186,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*50 × 50 − 49 × 49 = ?*",
+      "loesung": "99",
+      "erklaerung": "Trick: Bei *Nachbarzahlen* ist der Unterschied der Quadrate einfach ihre *Summe*: 50 + 49 = 99. Teste: 3 × 3 − 2 × 2 = 5!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "quadrat-differenz-nachbarn"
+    },
+    {
+      "id": 1187,
+      "kategorie": "iq",
+      "thema": "weihnachten",
+      "frage": "Am Heiligabend brennen *10 Kerzen*. Ein Windstoß bläst *3* davon aus. Wie viele Kerzen sind am nächsten Morgen *noch da*?",
+      "loesung": "3",
+      "erklaerung": "Die 7 brennenden sind über Nacht *abgebrannt* – übrig bleiben nur die *3 ausgeblasenen*. Darum: Kerzen nie allein brennen lassen 😉",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "kerzen-ausgeblasen"
+    },
+    {
+      "id": 1188,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Eine Mutter hat *5 Söhne*. Jeder Sohn hat *genau eine Schwester*. Wie viele *Kinder* hat sie?",
+      "links": {
+        "name": "Anna",
+        "sagt": "10"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "6"
+      },
+      "recht": "rechts",
+      "loesung": "6 – Ben hat recht",
+      "erklaerung": "Alle 5 Söhne haben *dieselbe* Schwester: 5 + 1 = *6 Kinder*.",
+      "sprich": "Eine Mutter hat fünf Söhne. Jeder Sohn hat genau eine Schwester. Wie viele Kinder hat sie? Anna sagt zehn. Ben sagt sechs. Wer hat recht?",
+      "sprich_loesung": "[laughs] Ben hat recht! Es ist dieselbe Schwester. Anna, du hast gerade vier Kinder erfunden.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "gemeinsame-schwester"
+    },
+    {
+      "id": 1189,
+      "kategorie": "wort",
+      "typ": "duell",
+      "frage": "Was ist richtig: *„Eigelb ist weiß“* oder *„Eigelb sind weiß“*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "ist weiß"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "sind weiß"
+      },
+      "recht": "keiner",
+      "loesung": "Keiner hat recht",
+      "erklaerung": "Grammatik hin oder her – Eigelb ist *gelb*! 😄 Weiß ist das Eiweiß.",
+      "sprich": "Was ist richtig: Eigelb ist weiß, oder Eigelb sind weiß? Anna sagt: ist weiß. Ben sagt: sind weiß. Wer hat recht?",
+      "sprich_loesung": "[laughs] Keiner von beiden! Eigelb ist gelb. Ihr zwei solltet heute lieber keine Plätzchen backen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "eigelb-grammatik"
+    },
+    {
+      "id": 1190,
+      "kategorie": "mathe",
+      "typ": "duell",
+      "frage": "Wunderkerzen kosten jetzt *4 €* statt *2 €*. Um wie viel *Prozent* sind sie teurer?",
+      "links": {
+        "name": "Anna",
+        "sagt": "100 %"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "50 %"
+      },
+      "recht": "links",
+      "loesung": "100 % – Anna hat recht",
+      "erklaerung": "Der Preis hat sich *verdoppelt*: 2 € mehr auf 2 € sind *+100 %*. 50 % wären nur 3 €.",
+      "sprich": "Wunderkerzen kosten jetzt vier Euro statt zwei. Um wie viel Prozent sind sie teurer? Anna sagt hundert Prozent. Ben sagt fünfzig. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Verdoppelt heißt plus hundert Prozent. [sarcastic] Ben, das war wohl eine Fehlzündung.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "verdoppelt-100-prozent"
+    },
+    {
+      "id": 1191,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Welche Zahl fehlt? – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*9 + ? = 15*",
+          "loesung": "6",
+          "sprich": "Welche Zahl fehlt? Neun plus wie viel ist fünfzehn?"
+        },
+        {
+          "frage": "*? × 4 = 36*",
+          "loesung": "9",
+          "sprich": "Wie viel mal vier ist sechsunddreißig?"
+        },
+        {
+          "frage": "*50 − ? = 28*",
+          "loesung": "22",
+          "sprich": "Fünfzig minus wie viel ist achtundzwanzig?"
+        },
+        {
+          "frage": "*? × 7 = 84*",
+          "loesung": "12",
+          "sprich": "Wie viel mal sieben ist vierundachtzig?"
+        },
+        {
+          "frage": "*? : 4 = 25*",
+          "loesung": "100",
+          "sprich": "Was geteilt durch vier ist fünfundzwanzig?"
+        }
+      ],
+      "loesung": "6 · 9 · 22 · 12 · 100",
+      "erklaerung": "Rückwärts rechnen: 15 − 9 · 36 : 4 · 50 − 28 · 84 : 7 · 25 × 4.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-luecken-1"
+    },
+    {
+      "id": 1192,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Mal 11 – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*11 × 4*",
+          "loesung": "44",
+          "sprich": "Elf mal vier?"
+        },
+        {
+          "frage": "*11 × 9*",
+          "loesung": "99",
+          "sprich": "Elf mal neun?"
+        },
+        {
+          "frage": "*11 × 12*",
+          "loesung": "132",
+          "sprich": "Elf mal zwölf?"
+        },
+        {
+          "frage": "*11 × 15*",
+          "loesung": "165",
+          "sprich": "Elf mal fünfzehn?"
+        },
+        {
+          "frage": "*11 × 25*",
+          "loesung": "275",
+          "sprich": "Elf mal fünfundzwanzig?"
+        }
+      ],
+      "loesung": "44 · 99 · 132 · 165 · 275",
+      "erklaerung": "Trick: Ziffern auseinanderziehen, ihre *Summe* in die Mitte – aus 25 wird 2 (2+5) 5 = 275.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-mal-11-1"
+    },
+    {
+      "id": 1193,
+      "kategorie": "wort",
+      "typ": "fehler",
+      "frage": "Die *Party-Liste* für Silvester: Ein Wort ist *falsch*. Welches?",
+      "caption": "Ein Wort ist falsch geschrieben – findest du es? 🎆",
+      "hashtags": [
+        "#rechtschreibung",
+        "#deutsch",
+        "#findedenfehler",
+        "#silvester"
+      ],
+      "zeilen": [
+        "Raclette",
+        "Sylvester",
+        "Konfetti",
+        "Feuerwerk",
+        "Wunderkerze"
+      ],
+      "fehler_zeile": 2,
+      "loesung": "Zeile 2 – Silvester mit i",
+      "erklaerung": "Der 31.12. heißt *Silvester* – mit i! Mit y ist es nur ein Vorname.",
+      "sprich": "Ein Wort ist falsch geschrieben. Findest du es?",
+      "sprich_loesung": "Zeile zwei! Silvester schreibt man mit i.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-rechtschreibung-silvester"
+    },
+    {
+      "id": 1194,
+      "kategorie": "mathe",
+      "typ": "fehler",
+      "frage": "Alles *mal 10* – aber eine Zeile *stimmt nicht*. Welche?",
+      "zeilen": [
+        "6 × 10 = 60",
+        "3,5 × 10 = 35",
+        "0,4 × 10 = 40",
+        "25 × 10 = 250",
+        "1,2 × 10 = 12"
+      ],
+      "fehler_zeile": 3,
+      "loesung": "Zeile 3 – 0,4 × 10 = 4",
+      "erklaerung": "0,4 × 10 = *4*, nicht 40. Mal 10 rückt das Komma nur *eine* Stelle nach rechts.",
+      "sprich": "Eine dieser Rechnungen ist falsch. Findest du sie?",
+      "sprich_loesung": "Zeile drei! Null Komma vier mal zehn ist vier.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-mal-zehn"
+    },
+    {
+      "id": 1195,
+      "kategorie": "mathe",
+      "thema": "trend_2026_12_28_feuerwerk",
+      "frage": "Du siehst die Rakete *platzen*, den *Knall* hörst du *3 Sekunden* später. Schall: *340 m/s*. Wie weit ist sie weg?",
+      "loesung": "1.020 m – gut 1 km",
+      "erklaerung": "3 × 340 m = *1.020 m*. Faustregel: Sekunden *durch 3* = Kilometer. Wusstest du? Das klappt auch beim Gewitter!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "schall-sekunden-faustregel"
+    },
+    {
+      "id": 1196,
+      "kategorie": "emoji",
+      "frage": "🍕 + 🍕 = 18\n🍕 + 🎁 + 🎁 = 23\n🐷 + 🐷 = 8\n*🐷 + 🍕 + 🎁 = ?*",
+      "loesung": "20",
+      "erklaerung": "🍕 = 9, 🎁 = 7, 🐷 = 4 → 4 + 9 + 7 = 20.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1197,
+      "kategorie": "emoji",
+      "frage": "🍉 + 🍉 = 12\n🍉 + 🍪 + 🍪 = 22\n🐷 + 🐷 = 10\n*🐷 + 🍉 + 🍪 = ?*",
+      "loesung": "19",
+      "erklaerung": "🍉 = 6, 🍪 = 8, 🐷 = 5 → 5 + 6 + 8 = 19.",
       "schwierigkeit": "leicht",
       "status": "neu"
     }
