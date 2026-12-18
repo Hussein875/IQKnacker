@@ -505,6 +505,52 @@
           "Zähl mit: 1, 2, 3 … 💥"
         ]
       }
+    },
+    "trend_2027_01_01_neujahr": {
+      "label": "NEUJAHR",
+      "akzent": "#7CE0FF",
+      "zeitraum": [
+        "01-01",
+        "01-03"
+      ],
+      "hashtags": [
+        "#neujahr",
+        "#vorsätze",
+        "#2027"
+      ],
+      "captions": [
+        "Neujahrsvorsatz-Check 💪 – wer hat richtig gezählt?",
+        "Team Anna oder Team Ben? 🎉"
+      ],
+      "texte": {
+        "hook": [
+          "Frohes neues Jahr 🎉",
+          "Der erste Vorsatz 2027 💪"
+        ]
+      }
+    },
+    "trend_2027_01_03_quadrantiden": {
+      "label": "QUADRANTIDEN",
+      "akzent": "#A99BFF",
+      "zeitraum": [
+        "01-02",
+        "01-04"
+      ],
+      "hashtags": [
+        "#sternschnuppen",
+        "#quadrantiden",
+        "#nachthimmel"
+      ],
+      "captions": [
+        "Sternschnuppen-Nacht ✨ – welches Wort passt?",
+        "Erst rätseln, dann nach oben schauen 🌠"
+      ],
+      "texte": {
+        "hook": [
+          "Blick nach oben ✨",
+          "Sternschnuppen-Nacht 🌠"
+        ]
+      }
     }
   },
   "raetsel": [
@@ -3130,6 +3176,349 @@
       "frage": "🍉 + 🍉 = 12\n🍉 + 🍪 + 🍪 = 22\n🐷 + 🐷 = 10\n*🐷 + 🍉 + 🍪 = ?*",
       "loesung": "19",
       "erklaerung": "🍉 = 6, 🍪 = 8, 🐷 = 5 → 5 + 6 + 8 = 19.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1198,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*ARMBAND___*\n*KUCKUCKS___*\n*SONNEN___*",
+      "loesung": "Uhr",
+      "erklaerung": "Armbanduhr, Kuckucksuhr, Sonnenuhr. Wusstest du? Sonnenuhren gibt es seit über 3.000 Jahren – die ältesten stammen aus Ägypten.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-uhr"
+    },
+    {
+      "id": 1199,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___FEE*\n*___ARZT*\n*___BÜRSTE*",
+      "loesung": "Zahn",
+      "erklaerung": "Zahnfee, Zahnarzt, Zahnbürste. Wusstest du? Zahnschmelz ist das härteste Material in deinem Körper – härter als jeder Knochen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-zahn"
+    },
+    {
+      "id": 1200,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___KLEE*\n*___PILZ*\n*___BRINGER*",
+      "loesung": "Glücks",
+      "erklaerung": "Glücksklee, Glückspilz, Glücksbringer. Wusstest du? Der Glücksklee im Silvester-Topf ist gar kein echter Klee, sondern ein Sauerklee.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-gluecks"
+    },
+    {
+      "id": 1201,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*KOPF___*\n*SOFA___*\n*NADEL___*",
+      "loesung": "Kissen",
+      "erklaerung": "Kopfkissen, Sofakissen, Nadelkissen. Wusstest du? Wir verschlafen etwa ein Drittel unseres Lebens – bei 90 Jahren also rund 30 Jahre!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-kissen"
+    },
+    {
+      "id": 1202,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*TAUCHER___*\n*SKI___*\n*LESE___*",
+      "loesung": "Brille",
+      "erklaerung": "Taucherbrille, Skibrille, Lesebrille. Wusstest du? Die ersten Brillen gab es schon um 1300 in Italien – als Lesehilfe.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-brille"
+    },
+    {
+      "id": 1203,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___LEITZAHL*\n*___BOTE*\n*___KARTE*",
+      "loesung": "Post",
+      "erklaerung": "Postleitzahl, Postbote, Postkarte. Wusstest du? Fünfstellige Postleitzahlen gibt es in Deutschland erst seit 1993 – vorher hatten sie vier Ziffern.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-post"
+    },
+    {
+      "id": 1204,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___HIMMEL*\n*___TISCH*\n*___HEMD*",
+      "loesung": "Nacht",
+      "erklaerung": "Nachthimmel, Nachttisch, Nachthemd. Wusstest du? Die Quadrantiden-Sternschnuppen heißen nach einem Sternbild, das es gar nicht mehr gibt.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-nacht",
+      "thema": "trend_2027_01_03_quadrantiden"
+    },
+    {
+      "id": 1205,
+      "kategorie": "mathe",
+      "frage": "Gestern: *−5 °C*. Heute: *3 °C*. Um wie viel Grad ist es *wärmer* geworden?",
+      "loesung": "8 Grad",
+      "erklaerung": "Von −5 bis 0 sind es 5 Grad, von 0 bis 3 noch 3: *8 Grad* – nicht 2! Wusstest du? Meerwasser gefriert erst bei etwa −2 °C.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "minusgrade-abstand"
+    },
+    {
+      "id": 1206,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*1.000 − 387 = ?*",
+      "loesung": "613",
+      "erklaerung": "Trick: Jede Ziffer auf *9* ergänzen, die letzte auf *10*: 3→6, 8→1, 7→3 = *613*. So zählen Kassierer blitzschnell das Wechselgeld.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "von-1000-abziehen"
+    },
+    {
+      "id": 1207,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*15 × 18 = ?*",
+      "loesung": "270",
+      "erklaerung": "Trick: *mal 10, dann die Hälfte dazu*: 180 + 90 = *270*. Klappt bei jedem „mal 15“ – und genauso für 15 % Trinkgeld!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "mal-15-trick"
+    },
+    {
+      "id": 1208,
+      "kategorie": "mathe",
+      "frage": "Im Kopf:\n*1 − 2 + 3 − 4 + … + 99 − 100 = ?*",
+      "loesung": "−50",
+      "erklaerung": "Trick: *Paare bilden!* (1 − 2), (3 − 4) … jedes Paar ist −1, und es gibt 50 Paare: *−50*. Ganz ohne 100 Rechenschritte.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "plus-minus-paare"
+    },
+    {
+      "id": 1209,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "*10 Finger* an *2 Händen*. Wie viele *Finger* sind an *10 Händen*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "100"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "50"
+      },
+      "recht": "rechts",
+      "loesung": "50 – Ben hat recht",
+      "erklaerung": "Eine Hand hat *5 Finger*: 10 × 5 = *50*. Die 100 kommt nur raus, wenn man „10 mal 10“ rechnet.",
+      "sprich": "Zehn Finger an zwei Händen. Wie viele Finger sind an zehn Händen? Anna sagt hundert. Ben sagt fünfzig. Wer hat recht?",
+      "sprich_loesung": "Ben hat recht! Fünf Finger pro Hand. [laughs] Anna, zähl lieber nochmal nach.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "finger-pro-hand"
+    },
+    {
+      "id": 1210,
+      "kategorie": "mathe",
+      "typ": "duell",
+      "frage": "*50 + 50 − 25 × 0 + 2 + 2* = ?",
+      "links": {
+        "name": "Anna",
+        "sagt": "104"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "0"
+      },
+      "recht": "links",
+      "loesung": "104 – Anna hat recht",
+      "erklaerung": "Punkt vor Strich: Das *× 0* trifft nur die 25. Also 50 + 50 − 0 + 2 + 2 = *104*.",
+      "sprich": "Fünfzig plus fünfzig minus fünfundzwanzig mal null plus zwei plus zwei. Anna sagt hundertvier. Ben sagt null. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Die Null erwischt nur die fünfundzwanzig. [sarcastic] Ben, du hast einfach alles weggenullt.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "mal-null-nur-ein-glied"
+    },
+    {
+      "id": 1211,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Dein Glas ist *voll*. Du trinkst *die Hälfte* – dann *die Hälfte vom Rest*. Wie viel ist *noch drin*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "Nichts"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "Ein Viertel"
+      },
+      "recht": "rechts",
+      "loesung": "Ein Viertel – Ben hat recht",
+      "erklaerung": "Nach dem ersten Schluck bleibt ½, davon trinkst du die Hälfte: übrig ist *¼ Glas*.",
+      "sprich": "Dein Glas ist voll. Du trinkst die Hälfte, dann die Hälfte vom Rest. Wie viel ist noch drin? Anna sagt: nichts. Ben sagt: ein Viertel. Wer hat recht?",
+      "sprich_loesung": "Ben hat recht! Ein Viertel ist noch drin. [laughs] Anna, du hast wohl heimlich ausgetrunken.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "haelfte-vom-rest"
+    },
+    {
+      "id": 1212,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Vorsatz: Ab *1. Januar* jeden *2. Tag* Sport. Wie oft im *Januar*?",
+      "links": {
+        "name": "Anna",
+        "sagt": "16-mal"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "15-mal"
+      },
+      "recht": "links",
+      "loesung": "16-mal – Anna hat recht",
+      "erklaerung": "Am 1., 3., 5. … 31. – das sind *16 Tage*. Wusstest du? Januar kommt von Janus, dem Gott mit zwei Gesichtern.",
+      "sprich": "Neujahrsvorsatz: Ab dem ersten Januar jeden zweiten Tag Sport. Wie oft im Januar? Anna sagt sechzehnmal. Ben sagt fünfzehnmal. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Der erste und der einunddreißigste zählen beide mit. [laughs] Ben hat beim Rechnen schon einen Tag geschwänzt.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "jeden-zweiten-tag-monat",
+      "thema": "trend_2027_01_01_neujahr"
+    },
+    {
+      "id": 1213,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Plus-Rechnen – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*6 + 7*",
+          "loesung": "13",
+          "sprich": "Sechs plus sieben?"
+        },
+        {
+          "frage": "*18 + 7*",
+          "loesung": "25",
+          "sprich": "Achtzehn plus sieben?"
+        },
+        {
+          "frage": "*46 + 38*",
+          "loesung": "84",
+          "sprich": "Sechsundvierzig plus achtunddreißig?"
+        },
+        {
+          "frage": "*99 + 57*",
+          "loesung": "156",
+          "sprich": "Neunundneunzig plus siebenundfünfzig?"
+        },
+        {
+          "frage": "*275 + 125*",
+          "loesung": "400",
+          "sprich": "Zweihundertfünfundsiebzig plus hundertfünfundzwanzig?"
+        }
+      ],
+      "loesung": "13 · 25 · 84 · 156 · 400",
+      "erklaerung": "Tricks: 46 + 38 = 46 + 40 − 2 · 99 + 57 = 100 + 56 · 275 + 125: 75 + 25 = 100.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-plus-1"
+    },
+    {
+      "id": 1214,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Quadratzahlen – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*4 × 4*",
+          "loesung": "16",
+          "sprich": "Vier mal vier?"
+        },
+        {
+          "frage": "*7 × 7*",
+          "loesung": "49",
+          "sprich": "Sieben mal sieben?"
+        },
+        {
+          "frage": "*9 × 9*",
+          "loesung": "81",
+          "sprich": "Neun mal neun?"
+        },
+        {
+          "frage": "*12 × 12*",
+          "loesung": "144",
+          "sprich": "Zwölf mal zwölf?"
+        },
+        {
+          "frage": "*15 × 15*",
+          "loesung": "225",
+          "sprich": "Fünfzehn mal fünfzehn?"
+        }
+      ],
+      "loesung": "16 · 49 · 81 · 144 · 225",
+      "erklaerung": "12 × 12 = ein Dutzend Dutzend · 15 × 15: 1 × 2 = 2, dann 25 dranhängen = 225.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-quadratzahlen-1"
+    },
+    {
+      "id": 1215,
+      "kategorie": "wort",
+      "typ": "fehler",
+      "frage": "Hier hat sich jemand *verschrieben*. Welches Wort ist *falsch*?",
+      "caption": "Ein Wort ist falsch geschrieben – findest du es? 🕵️",
+      "hashtags": [
+        "#rechtschreibung",
+        "#deutsch",
+        "#findedenfehler",
+        "#quiz"
+      ],
+      "zeilen": [
+        "Interesse",
+        "Karussell",
+        "Reperatur",
+        "Gelatine",
+        "Libelle"
+      ],
+      "fehler_zeile": 3,
+      "loesung": "Zeile 3 – Reparatur",
+      "erklaerung": "Richtig ist *Reparatur* – mit a, wie in reparieren!",
+      "sprich": "Ein Wort ist falsch geschrieben. Findest du es?",
+      "sprich_loesung": "Zeile drei! Reparatur schreibt man mit a – wie reparieren.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-rechtschreibung-reparatur"
+    },
+    {
+      "id": 1216,
+      "kategorie": "mathe",
+      "typ": "fehler",
+      "frage": "Ein *Kassenzettel*: Eine Zeile ist *falsch*. Welche?",
+      "zeilen": [
+        "2 Kakao à 2,50 € = 5,00 €",
+        "3 Brezeln à 1,50 € = 4,00 €",
+        "4 Kekse à 0,25 € = 1,00 €",
+        "5 Äpfel à 0,40 € = 2,00 €",
+        "1 Kuchen à 3,50 € = 3,50 €"
+      ],
+      "fehler_zeile": 2,
+      "loesung": "Zeile 2 – 4,50 €",
+      "erklaerung": "3 × 1,50 € = *4,50 €*, nicht 4,00 €. Da hätte dir die Kasse 50 Cent geschenkt!",
+      "sprich": "Eine Zeile auf diesem Kassenzettel ist falsch. Findest du sie?",
+      "sprich_loesung": "Zeile zwei! Drei Brezeln kosten vier Euro fünfzig.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-kassenzettel"
+    },
+    {
+      "id": 1217,
+      "kategorie": "emoji",
+      "frage": "🍕 + 🍕 + 🍕 = 24\n🍕 + 🐸 + 🐸 = 18\n🐼 + 🐼 = 4\n*🐼 + 🍕 + 🐸 = ?*",
+      "loesung": "15",
+      "erklaerung": "🍕 = 8, 🐸 = 5, 🐼 = 2 → 2 + 8 + 5 = 15.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1218,
+      "kategorie": "emoji",
+      "frage": "🎁 + 🎁 + 🎁 = 9\n🎁 + 🍑 + 🍑 = 21\n🐸 + 🐸 = 10\n*🐸 + 🎁 + 🍑 = ?*",
+      "loesung": "17",
+      "erklaerung": "🎁 = 3, 🍑 = 9, 🐸 = 5 → 5 + 3 + 9 = 17.",
       "schwierigkeit": "leicht",
       "status": "neu"
     }
