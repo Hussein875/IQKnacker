@@ -551,6 +551,52 @@
           "Sternschnuppen-Nacht 🌠"
         ]
       }
+    },
+    "trend_2027_01_06_skispringen": {
+      "label": "SKISPRINGEN",
+      "akzent": "#5CC8FF",
+      "zeitraum": [
+        "01-04",
+        "01-06"
+      ],
+      "hashtags": [
+        "#skispringen",
+        "#vierschanzentournee",
+        "#wintersport"
+      ],
+      "captions": [
+        "Finale im Skispringen ⛷️ – welches Wort passt?",
+        "Erst rätseln, dann Skispringen schauen 🦅"
+      ],
+      "texte": {
+        "hook": [
+          "Rätsel zum Skisprung-Finale ⛷️",
+          "Weit gesprungen, schnell gedacht? 🦅"
+        ]
+      }
+    },
+    "trend_2027_01_06_dreikoenig": {
+      "label": "DREIKÖNIG",
+      "akzent": "#F5C542",
+      "zeitraum": [
+        "01-04",
+        "01-06"
+      ],
+      "hashtags": [
+        "#dreikönig",
+        "#dreikönigskuchen",
+        "#heiligedreikönige"
+      ],
+      "captions": [
+        "Wer findet die Königsfigur? 👑",
+        "Dreikönigskuchen-Rätsel 👑 – wie sicher bist du?"
+      ],
+      "texte": {
+        "hook": [
+          "Wer wird König? 👑",
+          "Rätsel zum Dreikönigstag 👑"
+        ]
+      }
     }
   },
   "raetsel": [
@@ -3521,6 +3567,352 @@
       "erklaerung": "🎁 = 3, 🍑 = 9, 🐸 = 5 → 5 + 3 + 9 = 17.",
       "schwierigkeit": "leicht",
       "status": "neu"
+    },
+    {
+      "id": 1219,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___BEUTEL*\n*___LICHT*\n*___KANNE*",
+      "loesung": "Tee",
+      "erklaerung": "Teebeutel, Teelicht, Teekanne. Wusstest du? Nach Wasser ist Tee das meistgetrunkene Getränk der Welt.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-tee"
+    },
+    {
+      "id": 1220,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*SCHNEE___*\n*HAND___*\n*WASSER___*",
+      "loesung": "Ball",
+      "erklaerung": "Schneeball, Handball, Wasserball. Wusstest du? Schneebälle kleben nur um 0 °C richtig gut – bei strengem Frost ist der Schnee zu trocken.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-ball"
+    },
+    {
+      "id": 1221,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___REISE*\n*___LUPE*\n*___PUNKT*",
+      "loesung": "Zeit",
+      "erklaerung": "Zeitreise, Zeitlupe, Zeitpunkt. Wusstest du? Für Zeitlupe filmt die Kamera extra viele Bilder pro Sekunde – langsam wird es erst beim Abspielen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-zeit"
+    },
+    {
+      "id": 1222,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*KNÄCKE___*\n*BUTTER___*\n*VOLLKORN___*",
+      "loesung": "Brot",
+      "erklaerung": "Knäckebrot, Butterbrot, Vollkornbrot. Wusstest du? In Deutschland gibt es über 3.000 verschiedene Brotsorten – Weltrekord!",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "wort-dreier-brot"
+    },
+    {
+      "id": 1223,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___HUND*\n*___FAHRT*\n*___KUFEN*",
+      "loesung": "Schlitten",
+      "erklaerung": "Schlittenhund, Schlittenfahrt, Schlittenkufen. Wusstest du? Schlittenhunde schaffen an einem Tag über 100 Kilometer.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-schlitten"
+    },
+    {
+      "id": 1224,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt hinter alle drei?\n*TAGE___*\n*KOCH___*\n*BILDER___*",
+      "loesung": "Buch",
+      "erklaerung": "Tagebuch, Kochbuch, Bilderbuch. Wusstest du? „Buch“ kommt vermutlich von der Buche – früher schrieb man auf Tafeln aus Buchenholz.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-buch"
+    },
+    {
+      "id": 1225,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*48 + 49 + 50 + 51 + 52 = ?*",
+      "loesung": "250",
+      "erklaerung": "Trick: *Mitte mal Anzahl* – 5 × 50 = *250*. 48 und 52 gleichen sich aus, 49 und 51 auch. Klappt bei jeder Reihe von Nachbarzahlen!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "mitte-mal-anzahl"
+    },
+    {
+      "id": 1226,
+      "kategorie": "iq",
+      "frage": "Du hast *6 Eier*. *2* schlägst du auf, *2* brätst du, *2* isst du. Wie viele Eier hast du *noch*?",
+      "loesung": "4",
+      "erklaerung": "Es sind immer *dieselben 2 Eier*: aufgeschlagen, gebraten, gegessen. 6 − 2 = *4*. Wusstest du? Frische Eier sinken im Wasserglas, alte schwimmen.",
+      "sprich_loesung": "Vier! [laughs] Es sind immer dieselben zwei Eier: aufgeschlagen, gebraten, gegessen.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "eier-dieselben-zwei"
+    },
+    {
+      "id": 1227,
+      "kategorie": "mathe",
+      "frage": "Ohne Taschenrechner:\n*700 : 25 = ?*",
+      "loesung": "28",
+      "erklaerung": "Trick: Durch 25 ist dasselbe wie *mal 4, dann durch 100*. 700 × 4 = 2.800 – durch 100 = *28*. In jeden Hunderter passt die 25 viermal!",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "durch-25-trick"
+    },
+    {
+      "id": 1228,
+      "kategorie": "iq",
+      "frage": "Ein Stock hat *2 Enden*. Wie viele Enden haben *3½ Stöcke*?",
+      "loesung": "8",
+      "erklaerung": "Auch ein *halber* Stock hat *2 Enden*! Das sind 4 Stücke × 2 = *8* – nicht 7. Wer 3,5 × 2 rechnet, tappt in die Falle.",
+      "sprich": "Ein Stock hat zwei Enden. Wie viele Enden haben dreieinhalb Stöcke?",
+      "sprich_loesung": "Acht! Auch ein halber Stock hat zwei Enden.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "enden-halber-stock"
+    },
+    {
+      "id": 1229,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "An einem *Schiff* hängt eine Leiter, *3 Sprossen* sind unter Wasser. Die Flut steigt um *2 Sprossen*. Wie viele sind jetzt unter Wasser?",
+      "links": {
+        "name": "Anna",
+        "sagt": "3"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "5"
+      },
+      "recht": "links",
+      "loesung": "3 – Anna hat recht",
+      "erklaerung": "Das Schiff *schwimmt* und steigt mit der Flut – es bleiben *3 Sprossen* unter Wasser.",
+      "sprich": "An einem Schiff hängt eine Leiter, drei Sprossen sind unter Wasser. Die Flut steigt um zwei Sprossen. Wie viele sind jetzt unter Wasser? Anna sagt drei. Ben sagt fünf. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Das Schiff schwimmt und steigt einfach mit. [laughs] Ben, dein Schiff ist wohl festbetoniert.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "schiff-leiter-flut"
+    },
+    {
+      "id": 1230,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Lena schippt *3 Schneehaufen*, Tom *4*. Dann schieben sie *alle zusammen*. Wie viele Schneehaufen sind es jetzt?",
+      "links": {
+        "name": "Anna",
+        "sagt": "7"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "1"
+      },
+      "recht": "rechts",
+      "loesung": "1 – Ben hat recht",
+      "erklaerung": "Alle zusammengeschoben ergeben *einen* großen Haufen – nicht 7!",
+      "sprich": "Lena schippt drei Schneehaufen, Tom vier. Dann schieben sie alle zusammen. Wie viele Schneehaufen sind es jetzt? Anna sagt sieben. Ben sagt einen. Wer hat recht?",
+      "sprich_loesung": "Ben hat recht! Zusammengeschoben ist es ein einziger großer Haufen. [laughs] Anna rechnet noch, Ben baut schon den Schneemann.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "haufen-zusammenschieben"
+    },
+    {
+      "id": 1231,
+      "kategorie": "iq",
+      "typ": "duell",
+      "frage": "Du liest von *Seite 20* bis *Seite 30* – beide ganz. Wie viele *Seiten* hast du gelesen?",
+      "links": {
+        "name": "Anna",
+        "sagt": "11"
+      },
+      "rechts": {
+        "name": "Ben",
+        "sagt": "10"
+      },
+      "recht": "links",
+      "loesung": "11 – Anna hat recht",
+      "erklaerung": "Seite 20 zählt *mit*: 20, 21, 22 … 30 sind *11 Seiten*. Wer 30 − 20 rechnet, vergisst eine.",
+      "sprich": "Du liest von Seite zwanzig bis Seite dreißig, beide ganz. Wie viele Seiten hast du gelesen? Anna sagt elf. Ben sagt zehn. Wer hat recht?",
+      "sprich_loesung": "Anna hat recht! Seite zwanzig zählt mit, also elf. [sarcastic] Ben hat wohl eine Seite überblättert.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "von-bis-mitzaehlen"
+    },
+    {
+      "id": 1232,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Halbieren – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*Hälfte von 18*",
+          "loesung": "9",
+          "sprich": "Die Hälfte von achtzehn?"
+        },
+        {
+          "frage": "*Hälfte von 70*",
+          "loesung": "35",
+          "sprich": "Die Hälfte von siebzig?"
+        },
+        {
+          "frage": "*Hälfte von 96*",
+          "loesung": "48",
+          "sprich": "Die Hälfte von sechsundneunzig?"
+        },
+        {
+          "frage": "*Hälfte von 250*",
+          "loesung": "125",
+          "sprich": "Die Hälfte von zweihundertfünfzig?"
+        },
+        {
+          "frage": "*Hälfte von 730*",
+          "loesung": "365",
+          "sprich": "Die Hälfte von siebenhundertdreißig?"
+        }
+      ],
+      "loesung": "9 · 35 · 48 · 125 · 365",
+      "erklaerung": "Tricks: 96 = 100 − 4, also 50 − 2 · 730 = 700 + 30, also 350 + 15 = 365 – so viele Tage hat ein Jahr!",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-halbieren-1"
+    },
+    {
+      "id": 1233,
+      "kategorie": "mathe",
+      "typ": "level",
+      "frage": "5 Level Prozente – wie weit kommst du?",
+      "level": [
+        {
+          "frage": "*10 % von 50*",
+          "loesung": "5",
+          "sprich": "Zehn Prozent von fünfzig?"
+        },
+        {
+          "frage": "*50 % von 90*",
+          "loesung": "45",
+          "sprich": "Fünfzig Prozent von neunzig?"
+        },
+        {
+          "frage": "*25 % von 40*",
+          "loesung": "10",
+          "sprich": "Fünfundzwanzig Prozent von vierzig?"
+        },
+        {
+          "frage": "*20 % von 60*",
+          "loesung": "12",
+          "sprich": "Zwanzig Prozent von sechzig?"
+        },
+        {
+          "frage": "*5 % von 300*",
+          "loesung": "15",
+          "sprich": "Fünf Prozent von dreihundert?"
+        }
+      ],
+      "loesung": "5 · 45 · 10 · 12 · 15",
+      "erklaerung": "Tricks: 25 % = ein Viertel · 20 % = ein Fünftel · 5 % = die Hälfte von 10 %, also 30 : 2 = 15.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "level-prozente-2"
+    },
+    {
+      "id": 1234,
+      "kategorie": "wort",
+      "typ": "fehler",
+      "frage": "Fünf Wörter, die fast jeder täglich schreibt – *eins ist falsch*. Welches?",
+      "caption": "Ein Wort ist falsch geschrieben – findest du es? 🕵️",
+      "hashtags": [
+        "#rechtschreibung",
+        "#deutsch",
+        "#findedenfehler",
+        "#quiz"
+      ],
+      "zeilen": [
+        "Vielleicht",
+        "Allmählich",
+        "Endgültig",
+        "Vorraus",
+        "Übrigens"
+      ],
+      "fehler_zeile": 4,
+      "loesung": "Zeile 4 – Voraus",
+      "erklaerung": "Richtig ist *Voraus* – mit nur einem r: vor + aus. Genauso bei „voran“ und „vorüber“!",
+      "sprich": "Ein Wort ist falsch geschrieben. Findest du es?",
+      "sprich_loesung": "Zeile vier! Voraus schreibt man mit nur einem r.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-rechtschreibung-voraus"
+    },
+    {
+      "id": 1235,
+      "kategorie": "mathe",
+      "typ": "fehler",
+      "frage": "*Wechselgeld* vom 10-€-Schein: Eine Zeile ist *falsch*. Welche?",
+      "zeilen": [
+        "10 € − 3,50 € = 6,50 €",
+        "10 € − 8,00 € = 2,00 €",
+        "10 € − 1,20 € = 8,80 €",
+        "10 € − 4,50 € = 6,50 €",
+        "10 € − 9,90 € = 0,10 €"
+      ],
+      "fehler_zeile": 4,
+      "loesung": "Zeile 4 – 5,50 €",
+      "erklaerung": "10 € − 4,50 € = *5,50 €*, nicht 6,50 €. Die 6,50 € gehören zu Zeile 1!",
+      "sprich": "Wechselgeld vom Zehn-Euro-Schein. Eine Zeile ist falsch. Findest du sie?",
+      "sprich_loesung": "Zeile vier! Zehn minus vier fünfzig sind fünf Euro fünfzig.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "fehler-wechselgeld"
+    },
+    {
+      "id": 1236,
+      "kategorie": "wort",
+      "frage": "Welches Wort passt vor alle drei?\n*___SCHANZE*\n*___BRETT*\n*___TUCH*",
+      "loesung": "Sprung",
+      "erklaerung": "Sprungschanze, Sprungbrett, Sprungtuch. Wusstest du? Skispringer fliegen meist nur wenige Meter über dem Hang – er fällt fast so steil ab wie ihre Flugbahn.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "wort-dreier-sprung",
+      "thema": "trend_2027_01_06_skispringen"
+    },
+    {
+      "id": 1237,
+      "kategorie": "iq",
+      "thema": "trend_2027_01_06_dreikoenig",
+      "frage": "Dreikönigskuchen: In *einem* von *8 Stücken* steckt die Königsfigur. *7* sind gegessen – nichts. Wie sicher ist sie im *letzten*?",
+      "loesung": "100 %",
+      "erklaerung": "Sie *muss* im letzten Stück sein: *100 %* – nicht 1 zu 8! Wusstest du? Wer die Figur findet, ist in vielen Ländern einen Tag lang König.",
+      "sprich_loesung": "Hundert Prozent! [excited] Sie muss im letzten Stück stecken. Wer sie findet, ist heute König.",
+      "schwierigkeit": "leicht",
+      "status": "neu",
+      "konzept": "letztes-stueck-sicher"
+    },
+    {
+      "id": 1238,
+      "kategorie": "iq",
+      "frage": "Was kommt *einmal* in jeder *Minute*, *zweimal* in jedem *Moment*, aber *nie* in *tausend Jahren* vor?",
+      "loesung": "Der Buchstabe M",
+      "erklaerung": "Der Buchstabe *M*: einmal in „Minute“, zweimal in „Moment“, keinmal in „tausend Jahren“. Wer an die Zeit denkt, sucht ewig!",
+      "sprich_loesung": "Der Buchstabe M! [laughs] Einmal in Minute, zweimal in Moment.",
+      "schwierigkeit": "mittel",
+      "status": "neu",
+      "konzept": "buchstabe-m-raetsel"
+    },
+    {
+      "id": 1239,
+      "kategorie": "emoji",
+      "frage": "🐸 + 🐸 = 18\n🐸 + 🍒 + 🍒 = 19\n🍦 + 🍦 = 2\n*🍦 + 🐸 + 🍒 = ?*",
+      "loesung": "15",
+      "erklaerung": "🐸 = 9, 🍒 = 5, 🍦 = 1 → 1 + 9 + 5 = 15.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
+    },
+    {
+      "id": 1240,
+      "kategorie": "emoji",
+      "frage": "🍌 + 🍌 = 4\n🍌 + 🍒 + 🍒 = 20\n🍇 + 🍇 = 6\n*🍇 + 🍌 + 🍒 = ?*",
+      "loesung": "14",
+      "erklaerung": "🍌 = 2, 🍒 = 9, 🍇 = 3 → 3 + 2 + 9 = 14.",
+      "schwierigkeit": "leicht",
+      "status": "neu"
     }
   ],
   "gestrichen": [
@@ -3562,7 +3954,8 @@
     1101,
     1102,
     1103,
-    1104
+    1104,
+    1208
   ],
   "konzepte": {
     "11": "uhr-rechnen",
