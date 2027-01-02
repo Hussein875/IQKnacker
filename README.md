@@ -1,5 +1,7 @@
 # IQKnacker – Video-Generator
 
+> Beschreibt das alte Format mit einem Rätsel pro Video. Was für neue Folgen gilt, steht in `CLAUDE.md`.
+
 Erzeugt aus einer Rätsel-Liste (`raetsel.json`) automatisch fertige Hochformat-Videos für TikTok, Reels und Shorts – ohne Stimme, mit Text, Grafik, Musik und Soundeffekten.
 
 **Ablauf jedes Videos (1080 × 1920, 30 fps, H.264, ca. 15–28 Sekunden – im Schnitt 18 s leicht, 21 s mittel, 24 s schwer):**
